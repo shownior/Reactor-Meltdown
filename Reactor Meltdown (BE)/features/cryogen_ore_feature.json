@@ -1,0 +1,22 @@
+{
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+        "description": {
+            "identifier": "meltdown:cryogen_ore_feature"
+        },
+        "count": 8,
+        "discard_chance_on_air_exposure": 0.0,
+        "replace_rules": [
+            {
+                "places_block": "meltdown:cryogen_ore",
+                "may_replace": [
+                    "minecraft:deepslate",
+                    "minecraft:stone",
+                    "minecraft:granite",
+                    "minecraft:diorite",
+                    "minecraft:andesite"
+                ]
+            }
+        ]
+    }
+}

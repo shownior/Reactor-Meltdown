@@ -1,0 +1,30 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_name": "atlas.terrain",
+    "texture_data": {
+        "meltdown:cryogen_ore": {
+            "textures": "textures/meltdown/blocks/cryogen_ore"
+        },
+        "cryogen_ore": {
+            "textures": "textures/meltdown/blocks/cryogen_ore"
+        },
+        "meltdown:liquid_input": {
+            "textures": "textures/meltdown/blocks/liquid_input"
+        },
+        "liquid_input": {
+            "textures": "textures/meltdown/blocks/liquid_input"
+        },
+        "meltdown:reactor_alarm": {
+            "textures": "textures/meltdown/blocks/reactor_alarm"
+        },
+        "reactor_alarm": {
+            "textures": "textures/meltdown/blocks/reactor_alarm"
+        },
+        "meltdown:radioactive_grass": {
+            "textures": "textures/meltdown/blocks/radioactive_grass"
+        },
+        "radioactive_grass": {
+            "textures": "textures/meltdown/blocks/radioactive_grass"
+        }
+    }
+}

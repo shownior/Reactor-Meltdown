@@ -1,0 +1,89 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "meltdown:radioactive_cat",
+      "materials": {
+        "default": "cat"
+      },
+      "textures": {
+        "default": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "white": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "black": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "red": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "siamese": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "british": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "calico": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "persian": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "ragdoll": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "tabby": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "jellie": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "all_black": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "white_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "black_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "red_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "siamese_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "british_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "calico_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "persian_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "ragdoll_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "tabby_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "all_black_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "jellie_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_white": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_black": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_red": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_siamese": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_british": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_calico": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_persian": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_ragdoll": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_tabby": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_jellie": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_all_black": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_white_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_black_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_red_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_siamese_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_british_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_calico_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_persian_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_ragdoll_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_tabby_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_all_black_tame": "textures/entity/pamobile/meltdown_radioactive_cat",
+        "baby_jellie_tame": "textures/entity/pamobile/meltdown_radioactive_cat"
+      },
+      "geometry": {
+        "default": "geometry.meltdown_radioactive_cat_default",
+        "baby": "geometry.meltdown_radioactive_cat_baby"
+      },
+      "animations": {
+        "sneak": "animation.cat.sneak",
+        "walk": "animation.cat.walk",
+        "sprint": "animation.cat.sprint",
+        "sit": "animation.cat.sit",
+        "look_at_target": "animation.common.look_at_target",
+        "lie_down": "animation.cat.lie_down",
+        "baby_lie_down": "animation.cat.baby_lie_down",
+        "baby_sit": "animation.cat.baby_sit"
+      },
+      "animation_controllers": [
+        {
+          "look_at_target": "controller.animation.cat.look_at_target"
+        },
+        {
+          "move": "controller.animation.cat.move"
+        }
+      ],
+      "render_controllers": [
+        "controller.render.cat.v2"
+      ],
+      "scripts": {
+        "scale": "query.is_baby ? (1 / 0.4) : 1.0"
+      },
+      "spawn_egg": {
+        "texture": "radioactive_cat_spawn_egg"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+pack.name=Reactor Meltdown [BP]
+pack.description=Pacote de Comportamento Reactor Meltdown por Shownior Player
+
+item.spawn_egg.entity.meltdown:radioactive_cat.name=Invocar Gato Radioativo
+entity.meltdown:radioactive_cat.name=Gato Radioativo
+item.spawn_egg.entity.meltdown:radioactive_chicken.name=Invocar Galinha Radioativa
+entity.meltdown:radioactive_chicken.name=Galinha Radioativa
+item.spawn_egg.entity.meltdown:radioactive_cow.name=Invocar Vaca Radioativa
+entity.meltdown:radioactive_cow.name=Vaca Radioativa
+item.spawn_egg.entity.meltdown:radioactive_wolf.name=Invocar Lobo Radioativo
+entity.meltdown:radioactive_wolf.name=Lobo Radioativo
+item.meltdown:anti_radiation_helmet.name=Capacete Antirradiação
+item.meltdown:anti_radiation_helmet=Capacete Antirradiação
+item.meltdown:anti_radiation_chestplate.name=Peitoral Antirradiação
+item.meltdown:anti_radiation_chestplate=Peitoral Antirradiação
+item.meltdown:anti_radiation_leggins.name=Calças Antirradiação
+item.meltdown:anti_radiation_leggins=Calças Antirradiação
+item.meltdown:anti_radiation_boots.name=Botas Antirradiação
+item.meltdown:anti_radiation_boots=Botas Antirradiação
+
+item.meltdown:reinforced_glass_bottle.name=Garrafa de Vidro Reforçado\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle=Garrafa de Vidro Reforçado\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle_full.name=Garrafa de Vidro Reforçado (Cheia)\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle_full=Garrafa de Vidro Reforçado (Cheia)\n§bReactor Meltdown

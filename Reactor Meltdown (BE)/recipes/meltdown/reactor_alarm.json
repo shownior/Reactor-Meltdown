@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "meltdown:reactor_alarm" },
+        "tags": ["crafting_table"],
+        "pattern": [
+            "BLB",
+            "BSB",
+            "IRI"
+        ],
+        "key": {
+            "B": { "item": "minecraft:iron_bars" },
+            "L": { "item": "minecraft:redstone_lamp" },
+            "S": { "item": "minecraft:bell" },
+            "I": { "item": "minecraft:iron_ingot" },
+            "R": { "item": "minecraft:redstone" }
+        },
+        "result": { "item": "meltdown:reactor_alarm", "count": 1 }
+    }
+}

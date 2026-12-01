@@ -1,0 +1,17 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "meltdown:anti_radiation_leggins" },
+        "tags": ["crafting_table"],
+        "pattern": [
+            " C ",
+            "CHC",
+            " C "
+        ],
+        "key": {
+            "C": { "item": "meltdown:cryogen" },
+            "H": { "item": "minecraft:leather_leggings" }
+        },
+        "result": { "item": "meltdown:anti_radiation_leggins", "count": 1 }
+    }
+}

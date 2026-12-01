@@ -1,0 +1,16 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "meltdown:reinforced_glass_bottle" },
+        "tags": ["crafting_table"],
+        "pattern": [
+            "GGG",
+            "G G",
+            "GGG"
+        ],
+        "key": {
+            "G": { "item": "radioactive:reinforced_glass" }
+        },
+        "result": { "item": "meltdown:reinforced_glass_bottle", "count": 1 }
+    }
+}

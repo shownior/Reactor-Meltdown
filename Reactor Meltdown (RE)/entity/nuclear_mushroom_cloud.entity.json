@@ -1,0 +1,28 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "meltdown:nuclear_mushroom_cloud",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/meltdown/nuclear_mushroom_cloud"
+            },
+            "geometry": {
+                "default": "geometry.nuclear_mushroom_cloud"
+            },
+            "animations": {
+                "expand": "animation.nuclear_mushroom_cloud.expand"
+            },
+            "scripts": {
+                "animate": [
+                    "expand"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.default"
+            ]
+        }
+    }
+}

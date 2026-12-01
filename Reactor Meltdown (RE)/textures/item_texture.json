@@ -1,0 +1,72 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "meltdown:cryogen": {
+            "textures": "textures/meltdown/items/cryogen"
+        },
+        "cryogen": {
+            "textures": "textures/meltdown/items/cryogen"
+        },
+        "meltdown_anti_radiation_helmet": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_helmet"
+        },
+        "meltdown:anti_radiation_helmet": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_helmet"
+        },
+        "meltdown_anti_radiation_chestplate": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_chestplate"
+        },
+        "meltdown:anti_radiation_chestplate": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_chestplate"
+        },
+        "meltdown_anti_radiation_leggins": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_leggins"
+        },
+        "meltdown:anti_radiation_leggins": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_leggins"
+        },
+        "meltdown_anti_radiation_boots": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_boots"
+        },
+        "meltdown:anti_radiation_boots": {
+            "textures": "textures/items/pamobile/meltdown_anti_radiation_boots"
+        },
+        "radioactive_wolf_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_wolf_spawn_egg"
+        },
+        "meltdown:radioactive_wolf_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_wolf_spawn_egg"
+        },
+        "radioactive_cat_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_cat_spawn_egg"
+        },
+        "meltdown:radioactive_cat_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_cat_spawn_egg"
+        },
+        "radioactive_chicken_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_chicken_spawn_egg"
+        },
+        "meltdown:radioactive_chicken_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_chicken_spawn_egg"
+        },
+        "radioactive_cow_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_cow_spawn_egg"
+        },
+        "meltdown:radioactive_cow_spawn_egg": {
+            "textures": "textures/items/spawn_eggs/radioactive_cow_spawn_egg"
+        },
+        "meltdown:reinforced_glass_bottle": {
+            "textures": "textures/meltdown/items/reinforced_glass_bottle"
+        },
+        "reinforced_glass_bottle": {
+            "textures": "textures/meltdown/items/reinforced_glass_bottle"
+        },
+        "meltdown:reinforced_glass_bottle_full": {
+            "textures": "textures/meltdown/items/reinforced_glass_bottle_full"
+        },
+        "reinforced_glass_bottle_full": {
+            "textures": "textures/meltdown/items/reinforced_glass_bottle_full"
+        }
+    }
+}

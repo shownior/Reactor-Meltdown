@@ -1,0 +1,25 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "meltdown:reactor_alarm": {
+      "category": "neutral",
+      "max_distance": 96.0,
+      "sounds": [
+        {
+          "name": "sounds/meltdown/reactor_alarm",
+          "volume": 1.0
+        }
+      ]
+    },
+    "meltdown.reactor_alarm": {
+      "category": "neutral",
+      "max_distance": 96.0,
+      "sounds": [
+        {
+          "name": "sounds/meltdown/reactor_alarm",
+          "volume": 1.0
+        }
+      ]
+    }
+  }
+}

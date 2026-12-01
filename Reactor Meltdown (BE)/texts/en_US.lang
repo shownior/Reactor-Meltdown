@@ -1,0 +1,24 @@
+pack.name=Reactor Meltdown [BP]
+pack.description=Reactor Meltdown Behavior Pack by Shownior Player
+
+item.spawn_egg.entity.meltdown:radioactive_cat.name=Spawn Radioactive Cat
+entity.meltdown:radioactive_cat.name=Radioactive Cat
+item.spawn_egg.entity.meltdown:radioactive_chicken.name=Spawn Radioactive Chicken
+entity.meltdown:radioactive_chicken.name=Radioactive Chicken
+item.spawn_egg.entity.meltdown:radioactive_cow.name=Spawn Radioactive Cow
+entity.meltdown:radioactive_cow.name=Radioactive Cow
+item.spawn_egg.entity.meltdown:radioactive_wolf.name=Spawn Radioactive Wolf
+entity.meltdown:radioactive_wolf.name=Radioactive Wolf
+item.meltdown:anti_radiation_helmet.name=Anti Radiation Helmet
+item.meltdown:anti_radiation_helmet=Anti Radiation Helmet
+item.meltdown:anti_radiation_chestplate.name=Anti Radiation Chestplate
+item.meltdown:anti_radiation_chestplate=Anti Radiation Chestplate
+item.meltdown:anti_radiation_leggins.name=Anti Radiation Leggings
+item.meltdown:anti_radiation_leggins=Anti Radiation Leggings
+item.meltdown:anti_radiation_boots.name=Anti Radiation Boots
+item.meltdown:anti_radiation_boots=Anti Radiation Boots
+
+item.meltdown:reinforced_glass_bottle.name=Reinforced Glass Bottle\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle=Reinforced Glass Bottle\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle_full.name=Reinforced Glass Bottle (Full)\n§bReactor Meltdown
+item.meltdown:reinforced_glass_bottle_full=Reinforced Glass Bottle (Full)\n§bReactor Meltdown

@@ -1,0 +1,58 @@
+{
+    "format_version": "1.16.0",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "meltdown:nuclear_mushroom_cloud",
+            "is_spawnable": false,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {
+            "meltdown:despawn_group": {
+                "minecraft:instant_despawn": {}
+            }
+        },
+        "components": {
+            "minecraft:collision_box": {
+                "width": 0.1,
+                "height": 0.1
+            },
+            "minecraft:physics": {
+                "has_collision": false,
+                "has_gravity": false
+            },
+            "minecraft:pushable": {
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            },
+            "minecraft:scale": {
+                "value": 4.0
+            },
+            "minecraft:damage_sensor": {
+                "triggers": {
+                    "cause": "all",
+                    "deals_damage": false
+                }
+            },
+            "minecraft:knockback_resistance": {
+                "value": 1.0
+            },
+            "minecraft:timer": {
+                "time": 15.0,
+                "looping": false,
+                "time_down_event": {
+                    "event": "meltdown:despawn"
+                }
+            }
+        },
+        "events": {
+            "meltdown:despawn": {
+                "add": {
+                    "component_groups": [
+                        "meltdown:despawn_group"
+                    ]
+                }
+            }
+        }
+    }
+}

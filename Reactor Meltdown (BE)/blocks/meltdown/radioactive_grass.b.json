@@ -1,0 +1,75 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:block": {
+    "description": {
+      "identifier": "meltdown:radioactive_grass",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:loot": "loot_tables/meltdown/radioactive_grass.loot.json",
+      "minecraft:map_color": "#4a7c36",
+      "minecraft:geometry": {
+        "identifier": "geometry.radioactive_grass"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "meltdown:radioactive_grass",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:light_dampening": 15,
+      "minecraft:redstone_conductivity": {
+        "redstone_conductor": true
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.6,
+        "item_specific_speeds": [
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:wooden_tier')"
+            },
+            "destroy_speed": 0.38
+          },
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:stone_tier')"
+            },
+            "destroy_speed": 0.2
+          },
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:iron_tier')"
+            },
+            "destroy_speed": 0.15
+          },
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:golden_tier')"
+            },
+            "destroy_speed": 0.08
+          },
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:diamond_tier')"
+            },
+            "destroy_speed": 0.1
+          },
+          {
+            "item": {
+              "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:netherite_tier')"
+            },
+            "destroy_speed": 0.08
+          },
+          {
+            "item": {
+              "tags": "q.any_tag('minecraft:is_shovel')"
+            },
+            "destroy_speed": 0.15
+          }
+        ]
+      }
+    }
+  }
+}

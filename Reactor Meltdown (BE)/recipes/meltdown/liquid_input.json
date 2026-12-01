@@ -1,0 +1,20 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "meltdown:liquid_input" },
+        "tags": ["crafting_table"],
+        "pattern": [
+            "BHB",
+            "BCB",
+            "IUI"
+        ],
+        "key": {
+            "B": { "item": "minecraft:iron_bars" },
+            "H": { "item": "minecraft:hopper" },
+            "C": { "item": "radioactive:reactor_casing" },
+            "I": { "item": "minecraft:iron_ingot" },
+            "U": { "item": "minecraft:bucket" }
+        },
+        "result": { "item": "meltdown:liquid_input", "count": 1 }
+    }
+}

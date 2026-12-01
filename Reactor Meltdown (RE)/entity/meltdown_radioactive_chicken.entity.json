@@ -1,0 +1,55 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "meltdown:radioactive_chicken",
+      "min_engine_version": "1.12.0",
+      "materials": {
+        "default": "chicken",
+        "legs": "chicken_legs",
+        "cold": "chicken_cold"
+      },
+      "textures": {
+        "default": "textures/entity/pamobile/meltdown_radioactive_chicken",
+        "warm": "textures/entity/pamobile/meltdown_radioactive_chicken",
+        "cold": "textures/entity/pamobile/meltdown_radioactive_chicken",
+        "baby_default": "textures/entity/pamobile/meltdown_radioactive_chicken",
+        "baby_warm": "textures/entity/pamobile/meltdown_radioactive_chicken",
+        "baby_cold": "textures/entity/pamobile/meltdown_radioactive_chicken"
+      },
+      "geometry": {
+        "default": "geometry.meltdown_radioactive_chicken_default",
+        "warm": "geometry.meltdown_radioactive_chicken_warm",
+        "cold": "geometry.meltdown_radioactive_chicken_cold",
+        "baby": "geometry.meltdown_radioactive_chicken_baby"
+      },
+      "animations": {
+        "move": "animation.chicken.move",
+        "general": "animation.chicken.general",
+        "look_at_target": "animation.common.look_at_target",
+        "baby_transform": "animation.chicken.baby_transform"
+      },
+      "scripts": {
+        "animate": [
+          "general",
+          {
+            "move": "query.modified_move_speed"
+          },
+          "look_at_target"
+        ],
+        "pre_animation": [
+          "t.variant = query.property('minecraft:climate_variant');",
+          "v.index = (t.variant == 'temperate') ? 0 : ((t.variant == 'warm') ? 1 : 2);",
+          "v.is_cold = t.variant == 'cold';"
+        ],
+        "scale": "query.is_baby ? 2.0 : 1.0"
+      },
+      "render_controllers": [
+        "controller.render.chicken.v3"
+      ],
+      "spawn_egg": {
+        "texture": "radioactive_chicken_spawn_egg"
+      }
+    }
+  }
+}

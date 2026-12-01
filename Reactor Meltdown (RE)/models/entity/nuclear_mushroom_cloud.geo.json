@@ -1,0 +1,628 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.nuclear_mushroom_cloud",
+                "texture_width": 512,
+                "texture_height": 512,
+                "visible_bounds_width": 96,
+                "visible_bounds_height": 96,
+                "visible_bounds_offset": [
+                    0,
+                    36,
+                    0
+                ]
+            },
+            "bones": [
+                {
+                    "name": "root",
+                    "pivot": [
+                        0,
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "name": "mushroom_cloud",
+                    "parent": "root",
+                    "pivot": [
+                        0,
+                        0,
+                        0
+                    ]
+                },
+                {
+                    "name": "lightBall",
+                    "parent": "mushroom_cloud",
+                    "pivot": [
+                        0,
+                        43,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -16,
+                                27,
+                                -16
+                            ],
+                            "size": [
+                                32,
+                                32,
+                                32
+                            ],
+                            "uv": [
+                                300,
+                                0
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "lowerCloud",
+                    "parent": "mushroom_cloud",
+                    "pivot": [
+                        0,
+                        19,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -50,
+                                12,
+                                -50
+                            ],
+                            "size": [
+                                100,
+                                16,
+                                100
+                            ],
+                            "uv": [
+                                0,
+                                0
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "lowerCloud_planes",
+                    "parent": "lowerCloud",
+                    "pivot": [
+                        0,
+                        22,
+                        0
+                    ]
+                },
+                {
+                    "name": "cube_r1",
+                    "parent": "lowerCloud_planes",
+                    "pivot": [
+                        -16,
+                        42,
+                        16
+                    ],
+                    "rotation": [
+                        0,
+                        -45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -82,
+                                15,
+                                16
+                            ],
+                            "size": [
+                                66,
+                                40,
+                                0
+                            ],
+                            "uv": [
+                                142,
+                                342
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r2",
+                    "parent": "lowerCloud_planes",
+                    "pivot": [
+                        16,
+                        42,
+                        -16
+                    ],
+                    "rotation": [
+                        0,
+                        -45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                16,
+                                15,
+                                -16
+                            ],
+                            "size": [
+                                66,
+                                40,
+                                0
+                            ],
+                            "uv": [
+                                142,
+                                342
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r3",
+                    "parent": "lowerCloud_planes",
+                    "pivot": [
+                        16,
+                        42,
+                        16
+                    ],
+                    "rotation": [
+                        0,
+                        45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                16,
+                                15,
+                                16
+                            ],
+                            "size": [
+                                66,
+                                40,
+                                0
+                            ],
+                            "uv": [
+                                142,
+                                342
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r4",
+                    "parent": "lowerCloud_planes",
+                    "pivot": [
+                        -16,
+                        42,
+                        -16
+                    ],
+                    "rotation": [
+                        0,
+                        45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -82,
+                                15,
+                                -16
+                            ],
+                            "size": [
+                                66,
+                                40,
+                                0
+                            ],
+                            "uv": [
+                                142,
+                                342
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "plume",
+                    "parent": "mushroom_cloud",
+                    "pivot": [
+                        0,
+                        15,
+                        0
+                    ]
+                },
+                {
+                    "name": "cube_r5",
+                    "parent": "plume",
+                    "pivot": [
+                        0,
+                        59.8,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -32,
+                                -1.2,
+                                0
+                            ],
+                            "size": [
+                                64,
+                                122,
+                                0
+                            ],
+                            "uv": [
+                                256,
+                                220
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r6",
+                    "parent": "plume",
+                    "pivot": [
+                        0,
+                        59.8,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        -45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -32,
+                                -1.2,
+                                0
+                            ],
+                            "size": [
+                                64,
+                                122,
+                                0
+                            ],
+                            "uv": [
+                                256,
+                                220
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "plumeBlast",
+                    "parent": "plume",
+                    "pivot": [
+                        0,
+                        95.8,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -18,
+                                66.8,
+                                -18
+                            ],
+                            "size": [
+                                36,
+                                29,
+                                36
+                            ],
+                            "uv": [
+                                240,
+                                116
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "plumeRing",
+                    "parent": "plume",
+                    "pivot": [
+                        0,
+                        50.8,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -36,
+                                49.8,
+                                -36
+                            ],
+                            "size": [
+                                72,
+                                2,
+                                72
+                            ],
+                            "uv": [
+                                296,
+                                440
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "upperCloud",
+                    "parent": "mushroom_cloud",
+                    "pivot": [
+                        0,
+                        95.8,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -40,
+                                95.8,
+                                -40
+                            ],
+                            "size": [
+                                80,
+                                24,
+                                80
+                            ],
+                            "uv": [
+                                0,
+                                116
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "upperCloud1",
+                    "parent": "upperCloud",
+                    "pivot": [
+                        0,
+                        119.8,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -32,
+                                119.8,
+                                -32
+                            ],
+                            "size": [
+                                64,
+                                15,
+                                64
+                            ],
+                            "uv": [
+                                0,
+                                220
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "upperCloud_planes",
+                    "parent": "upperCloud",
+                    "pivot": [
+                        0,
+                        107.8,
+                        0
+                    ]
+                },
+                {
+                    "name": "cube_r7",
+                    "parent": "upperCloud_planes",
+                    "pivot": [
+                        16,
+                        -4.2,
+                        -16
+                    ],
+                    "rotation": [
+                        0,
+                        -45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -7,
+                                78.8,
+                                -16
+                            ],
+                            "size": [
+                                71,
+                                69,
+                                0
+                            ],
+                            "uv": [
+                                0,
+                                299
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r8",
+                    "parent": "upperCloud_planes",
+                    "pivot": [
+                        16,
+                        -4.2,
+                        16
+                    ],
+                    "rotation": [
+                        0,
+                        45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -7,
+                                78.8,
+                                16
+                            ],
+                            "size": [
+                                71,
+                                69,
+                                0
+                            ],
+                            "uv": [
+                                0,
+                                299
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r9",
+                    "parent": "upperCloud_planes",
+                    "pivot": [
+                        -16,
+                        -4.2,
+                        16
+                    ],
+                    "rotation": [
+                        0,
+                        -45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -64,
+                                78.8,
+                                16
+                            ],
+                            "size": [
+                                71,
+                                69,
+                                0
+                            ],
+                            "uv": [
+                                0,
+                                299
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "cube_r10",
+                    "parent": "upperCloud_planes",
+                    "pivot": [
+                        -16,
+                        -4.2,
+                        -16
+                    ],
+                    "rotation": [
+                        0,
+                        45,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -64,
+                                78.8,
+                                -16
+                            ],
+                            "size": [
+                                71,
+                                69,
+                                0
+                            ],
+                            "uv": [
+                                0,
+                                299
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "rings",
+                    "parent": "mushroom_cloud",
+                    "pivot": [
+                        0,
+                        79,
+                        0
+                    ]
+                },
+                {
+                    "name": "upperRing",
+                    "parent": "rings",
+                    "pivot": [
+                        0,
+                        83,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -36,
+                                82,
+                                -36
+                            ],
+                            "size": [
+                                72,
+                                2,
+                                72
+                            ],
+                            "uv": [
+                                296,
+                                440
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "lowerRing",
+                    "parent": "rings",
+                    "pivot": [
+                        0,
+                        75,
+                        0
+                    ],
+                    "cubes": [
+                        {
+                            "origin": [
+                                -36,
+                                74,
+                                -36
+                            ],
+                            "size": [
+                                72,
+                                2,
+                                72
+                            ],
+                            "uv": [
+                                296,
+                                440
+                            ],
+                            "inflate": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
